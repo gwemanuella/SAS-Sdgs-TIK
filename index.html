@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SDGs & Kesetaraan Gender — Kolaborasi IPS, PPKn & TIK</title>
+  <style>
+    @font-face {
+      font-family: 'Bakery Goods';
+      src: url('fonts/Bakery Goods.ttf') format('truetype'),
+           url('fonts/Bakery Goods.otf') format('opentype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: 'Coolvetica';
+      src: url('fonts/Coolvetica.ttf') format('truetype'),
+           url('fonts/Coolvetica.otf') format('opentype');
+      font-weight: normal;
+      font-style: normal;
+      font-display: swap;
+    }
+  </style>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- Empty Rectangular Slot for banner.png -->
+    <div class="banner-slot">
+      <img src="e.png" alt="" onerror="this.style.display='none';">
+    </div>
+
+    <!-- Centered Text-Only Navigation -->
+    <nav class="top-nav" aria-label="Navigasi Utama">
+      <ul class="nav-menu">
+        <li class="nav-group">
+          <button type="button" class="nav-btn is-active" data-tab="tab-beranda">Beranda</button>
+        </li>
+
+        <li class="nav-group">
+          <button type="button" class="nav-btn" data-tab="tab-sdgs">SDGs &amp; Pilar</button>
+          <ul class="sub-menu">
+            <li><button type="button" class="sub-link" data-tab="tab-sdgs" data-scroll="sec-pilar">4 Pilar Utama</button></li>
+            <li><button type="button" class="sub-link" data-tab="tab-sdgs" data-scroll="sec-ciri">Ciri-Ciri SDGs</button></li>
+            <li><button type="button" class="sub-link" data-tab="tab-sdgs" data-scroll="sec-dampak">Dampak &amp; Tantangan</button></li>
+            <li><button type="button" class="sub-link" data-tab="tab-sdgs" data-scroll="sec-ips">Kajian IPS</button></li>
+          </ul>
+        </li>
+
+        <li class="nav-group">
+          <button type="button" class="nav-btn" data-tab="tab-sdgs5">SDGs 5</button>
+          <ul class="sub-menu">
+            <li><button type="button" class="sub-link" data-tab="tab-sdgs5" data-scroll="sec-target5">Target Kesetaraan Gender</button></li>
+            <li><button type="button" class="sub-link" data-tab="tab-sdgs5" data-scroll="sec-isu5">Permasalahan &amp; Faktor</button></li>
+            <li><button type="button" class="sub-link" data-tab="tab-sdgs5" data-scroll="sec-global5">Kerja Sama Global</button></li>
+          </ul>
+        </li>
+
+        <li class="nav-group">
+          <button type="button" class="nav-btn" data-tab="tab-pancasila">Pancasila</button>
+        </li>
+
+        <li class="nav-group">
+          <button type="button" class="nav-btn" data-tab="tab-tentang">Tentang Saya</button>
+        </li>
+      </ul>
+    </nav>
+
+    <main>
+      <!-- ================= BERANDA ================= -->
+      <section id="tab-beranda" class="tab-view is-active">
+        <article class="info-card blush-card">
+          <h2 class="section-heading">Sustainable Development Goals (SDGs)</h2>
+          <p>
+            Sustainable Development Goals (SDGs) atau Tujuan Pembangunan Berkelanjutan merupakan 17 tujuan global yang disepakati oleh negara-negara anggota Perserikatan Bangsa-Bangsa (PBB) pada tahun 2015. SDGs dibentuk sebagai upaya bersama untuk mengatasi berbagai permasalahan dunia, seperti kemiskinan, kesenjangan sosial, perubahan iklim, dan kerusakan lingkungan. Seluruh tujuan ini ditargetkan tercapai pada tahun 2030 demi menciptakan kehidupan yang lebih baik bagi generasi sekarang maupun mendatang.
+          </p>
+          <p>
+            SDGs tidak hanya berfokus pada pembangunan suatu negara, tetapi juga memperhatikan kesejahteraan seluruh masyarakat. Setiap negara diharapkan dapat mengembangkan kebijakan dan program yang sesuai dengan kebutuhan masyarakatnya. Selain itu, SDGs menekankan pentingnya keseimbangan antara perkembangan ekonomi, keadilan sosial, dan kelestarian lingkungan agar pembangunan dapat berlangsung dalam jangka panjang.
+          </p>
+          <div class="accent-box">
+            <p>
+              SDGs mencakup empat bidang utama, yaitu sosial, ekonomi, lingkungan, dan tata kelola. Pencapaiannya membutuhkan kerja sama antara pemerintah, organisasi internasional, perusahaan, dan masyarakat. Prinsip Leave No One Behind atau "Tidak Meninggalkan Siapa Pun" menekankan bahwa setiap orang berhak mendapatkan kesempatan dan kesejahteraan yang setara. Artinya, pembangunan tidak boleh hanya menguntungkan kelompok tertentu, tetapi harus memberikan manfaat bagi seluruh lapisan masyarakat, termasuk kelompok yang rentan mengalami diskriminasi.
+            </p>
+          </div>
+          <div class="amber-callout">
+            Pembangunan berkelanjutan menempatkan keadilan, kesejahteraan bersama, dan kelestarian lingkungan sebagai fondasi masa depan.
+          </div>
+          <div class="tab-pic-frame">
+            <img src="sdgs.png" alt="Ilustrasi SDGs 1" onerror="this.style.display='none';">
+          </div>
+        </article>
+      </section>
+
+      <!-- ================= SDGs & PILAR ================= -->
+      <section id="tab-sdgs" class="tab-view">
+        <article id="sec-pilar" class="info-card">
+          <h2 class="section-heading">4 Pilar Utama</h2>
+          <div class="two-col-grid">
+            <div class="mini-box">
+              <h3 class="mini-box-title">Sosial</h3>
+              <p>
+                Fokus pada pemenuhan hak dasar manusia secara adil (SDGs 1 Tanpa Kemiskinan, SDGs 2 Tanpa Kelaparan, SDGs 3 Kehidupan Sehat, SDGs 4 Pendidikan Berkualitas, dan SDGs 5 Kesetaraan Gender). Pilar ini bertujuan meningkatkan kualitas hidup masyarakat melalui pemenuhan kebutuhan dasar, perlindungan hak manusia, serta pemerataan akses terhadap pendidikan dan kesehatan. Pembangunan sosial juga berusaha mengurangi diskriminasi dan memastikan setiap orang mendapatkan kesempatan yang sama untuk hidup dengan layak.
+              </p>
+            </div>
+
+            <div class="mini-box">
+              <h3 class="mini-box-title">Ekonomi</h3>
+              <p>
+                Fokus pada pertumbuhan ekonomi yang inklusif dan berkelanjutan (SDGs 7 Energi Bersih, SDGs 8 Pekerjaan Layak, SDGs 9 Industri &amp; Inovasi, SDGs 10 Berkurangnya Kesenjangan, dan SDGs 17 Kemitraan). Pilar ini mendorong terciptanya lapangan pekerjaan, perkembangan teknologi, serta pemerataan kesempatan ekonomi bagi seluruh masyarakat. Pertumbuhan ekonomi tidak hanya dilihat dari peningkatan pendapatan negara, tetapi juga dari kesejahteraan pekerja dan kemampuan masyarakat untuk memperoleh kehidupan yang lebih baik.
+              </p>
+            </div>
+
+            <div class="mini-box">
+              <h3 class="mini-box-title">Lingkungan</h3>
+              <p>
+                Fokus pada pengelolaan sumber daya alam dan lingkungan hidup (SDGs 6 Air Bersih, SDGs 11 Kota Berkelanjutan, SDGs 12 Konsumsi &amp; Produksi Bertanggung Jawab, SDGs 13 Penanganan Perubahan Iklim, SDGs 14 Ekosistem Lautan, dan SDGs 15 Ekosistem Daratan). Pilar ini bertujuan menjaga keseimbangan alam, mengurangi pencemaran, serta melindungi sumber daya alam untuk generasi mendatang. Hal ini dapat dilakukan melalui pengelolaan sampah, penggunaan energi terbarukan, dan perlindungan terhadap ekosistem darat maupun laut.
+              </p>
+            </div>
+
+            <div class="mini-box">
+              <h3 class="mini-box-title">Hukum dan Tata Kelola</h3>
+              <p>
+                Fokus pada kepastian hukum dan tata kelola pemerintahan yang efektif (SDGs 16 Perdamaian, Keadilan, dan Kelembagaan yang Tangguh). Pilar ini mendorong pemerintahan yang transparan, bertanggung jawab, serta menjunjung tinggi keadilan dan hak setiap warga negara. Pemerintahan juga diharapkan dapat memberikan perlindungan hukum yang setara, mencegah korupsi, dan memastikan masyarakat memiliki kesempatan untuk berpartisipasi dalam pengambilan keputusan.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <article id="sec-ciri" class="info-card blush-card">
+          <h2 class="section-heading">Ciri-Ciri</h2>
+          <div class="item-block">
+            <h3 class="item-title">Universal</h3>
+            <p>
+              Berlaku untuk seluruh negara, baik negara maju maupun berkembang. Artinya, SDGs bukan hanya tanggung jawab negara tertentu, tetapi merupakan tujuan bersama seluruh dunia. Setiap negara memiliki tanggung jawab untuk ikut mencapai tujuan SDGs sesuai dengan kondisi, kebutuhan, dan kemampuan masing-masing.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Terintegrasi</h3>
+            <p>
+              Setiap tujuan saling berhubungan dan tidak dapat dicapai secara terpisah. Kemajuan dalam satu bidang dapat memengaruhi bidang lainnya. Contohnya, peningkatan kualitas pendidikan dapat membantu mengurangi kemiskinan karena masyarakat memiliki kesempatan lebih besar untuk mendapatkan pekerjaan yang layak.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Inklusif</h3>
+            <p>
+              Melibatkan seluruh lapisan masyarakat tanpa membedakan gender, status sosial, atau latar belakang. Setiap orang memiliki kesempatan untuk ikut berpartisipasi dalam pembangunan. Prinsip ini juga memastikan kelompok rentan mendapatkan perhatian agar tidak tertinggal dalam proses pembangunan.
+            </p>
+          </div>
+        </article>
+
+        <article id="sec-dampak" class="info-card">
+          <h2 class="section-heading">Dampak dan Tantangan</h2>
+          <div class="three-col-grid">
+            <div class="mini-box">
+              <h3 class="mini-box-title">Dampak Positif bagi Masyarakat</h3>
+              <ul class="clean-list">
+                <li>Mengurangi kemiskinan dan kesenjangan sosial.</li>
+                <li>Meningkatkan akses terhadap pendidikan dan kesehatan.</li>
+                <li>Menciptakan lapangan pekerjaan yang lebih layak.</li>
+                <li>Mendorong kesetaraan hak dan kesempatan.</li>
+                <li>Meningkatkan kualitas hidup masyarakat.</li>
+              </ul>
+            </div>
+
+            <div class="mini-box">
+              <h3 class="mini-box-title">Dampak Positif bagi Lingkungan</h3>
+              <ul class="clean-list">
+                <li>Meningkatkan kesadaran menjaga lingkungan.</li>
+                <li>Mengurangi pencemaran dan penumpukan sampah.</li>
+                <li>Melindungi keanekaragaman hayati.</li>
+                <li>Mendorong penggunaan energi terbarukan.</li>
+              </ul>
+            </div>
+
+            <div class="mini-box warm">
+              <h3 class="mini-box-title">Dampak Negatif dan Tantangan</h3>
+              <ul class="clean-list">
+                <li>Membutuhkan biaya dan sumber daya yang besar.</li>
+                <li>Pembangunan infrastruktur dapat merusak lingkungan jika tidak direncanakan dengan baik.</li>
+                <li>Penerapan kebijakan yang tidak merata dapat memperbesar kesenjangan.</li>
+                <li>Perubahan sistem produksi dapat membebani usaha kecil jika tidak disertai bantuan.</li>
+                <li>Perbedaan kepentingan antarnegara dapat menghambat pencapaian tujuan.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article id="sec-ips" class="info-card">
+          <h2 class="section-heading">IPS</h2>
+          <p>
+            Sustainable Development Goals (SDGs) atau Tujuan Pembangunan Berkelanjutan adalah 17 tujuan global yang disepakati oleh negara-negara anggota Perserikatan Bangsa-Bangsa (PBB) pada tahun 2015. SDGs bertujuan menciptakan kehidupan yang lebih baik dengan mengatasi kemiskinan, kesenjangan sosial, dan kerusakan lingkungan hingga tahun 2030.
+          </p>
+          <p>
+            Menurut Jeffrey D. Sachs, pembangunan berkelanjutan merupakan pembangunan yang berusaha menyeimbangkan kemajuan ekonomi, kesejahteraan sosial, dan kelestarian lingkungan agar kebutuhan manusia saat ini dapat terpenuhi tanpa mengorbankan generasi mendatang.
+          </p>
+          <p>
+            Pembangunan berkelanjutan juga menekankan bahwa kemajuan suatu negara tidak hanya dapat diukur dari pendapatan atau perkembangan industrinya. Kualitas pendidikan, kesehatan masyarakat, pemerataan kesejahteraan, serta kondisi lingkungan juga menjadi bagian penting dalam menentukan keberhasilan pembangunan. Oleh karena itu, SDGs menjadi pedoman bagi negara-negara untuk menciptakan pembangunan yang lebih adil dan bertanggung jawab
+          </p>
+          <div class="tab-pic-frame">
+            <img src="meet.jpg" alt="Ilustrasi SDGs 2" onerror="this.style.display='none';">
+          </div>
+        </article>
+      </section>
+
+      <!-- ================= SDGs 5 ================= -->
+      <section id="tab-sdgs5" class="tab-view">
+        <article class="info-card blush-card">
+          <h2 class="section-heading">SDGs Pilihan: Tujuan 5 – Kesetaraan Gender</h2>
+          <p>
+            Kesetaraan gender adalah kondisi ketika perempuan dan laki-laki memiliki hak, tanggung jawab, serta kesempatan yang sama dalam berbagai aspek kehidupan, seperti pendidikan, pekerjaan, politik, dan kehidupan sosial. Kedua gender berhak mendapatkan perlakuan yang adil tanpa diskriminasi berdasarkan gender.
+          </p>
+          <p>
+            SDGs 5 bertujuan menghapus segala bentuk diskriminasi dan kekerasan terhadap perempuan serta anak perempuan. Tujuan ini juga memperjuangkan kebebasan perempuan dalam menentukan pilihan hidup, memperoleh pendidikan, bekerja, dan berpartisipasi dalam pengambilan keputusan. Kesetaraan gender bukan berarti satu gender lebih unggul daripada yang lain, melainkan memastikan setiap orang mendapatkan hak dan kesempatan yang sama.
+          </p>
+        </article>
+
+        <article id="sec-target5" class="info-card">
+          <h2 class="section-heading">Target</h2>
+          <div class="item-block">
+            <h3 class="item-title">Menghapus diskriminasi terhadap perempuan dan anak perempuan</h3>
+            <p>
+              Memastikan perempuan mendapatkan hak dan perlakuan yang setara dalam kehidupan sosial, pendidikan, ekonomi, maupun politik. Diskriminasi berdasarkan gender harus dihilangkan agar perempuan dapat mengembangkan kemampuan dan menentukan masa depannya tanpa batasan yang tidak adil.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Mengakhiri kekerasan dan eksploitasi terhadap perempuan</h3>
+            <p>
+              Memberikan perlindungan terhadap perempuan dari segala bentuk kekerasan, pelecehan, perdagangan manusia, dan eksploitasi. Setiap perempuan berhak merasa aman di lingkungan keluarga, sekolah, tempat kerja, maupun ruang publik.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Menghapus praktik perkawinan anak</h3>
+            <p>
+              Melindungi hak anak perempuan agar dapat memperoleh pendidikan, mengembangkan diri, dan menentukan masa depannya ketika sudah dewasa. Perkawinan anak dapat membatasi kesempatan pendidikan dan meningkatkan risiko ketergantungan ekonomi.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Memberikan kesempatan yang sama dalam kepemimpinan dan pengambilan keputusan</h3>
+            <p>
+              Memastikan perempuan memiliki kebebasan untuk menyampaikan pendapat dan ikut berpartisipasi dalam keputusan yang memengaruhi kehidupannya. Pendapat perempuan harus dihargai dan dipertimbangkan tanpa dibatasi oleh pandangan bahwa laki-laki lebih pantas mengambil keputusan.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Menjamin akses perempuan terhadap pendidikan, kesehatan, dan pekerjaan</h3>
+            <p>
+              Memastikan perempuan mendapatkan fasilitas serta kesempatan yang sama tanpa mengalami pembatasan berdasarkan gender. Pendidikan dan pekerjaan merupakan hak setiap manusia yang dapat membantu perempuan mencapai kemandirian dan kesejahteraan.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Mengakui dan menghargai pekerjaan rumah tangga serta perawatan yang tidak dibayar</h3>
+            <p>
+              Menghargai pekerjaan seperti memasak, membersihkan rumah, dan merawat anggota keluarga yang sering dianggap sebagai tanggung jawab perempuan. Pekerjaan tersebut seharusnya diakui sebagai bentuk kontribusi yang penting dan dibagi secara adil.
+            </p>
+          </div>
+        </article>
+
+        <article id="sec-isu5" class="info-card">
+          <h2 class="section-heading">Permasalahan Kesetaraan Gender</h2>
+          <div class="item-block">
+            <h3 class="item-title">Stereotip gender</h3>
+            <p>
+              Anggapan bahwa laki-laki harus kuat dan perempuan harus lembut merupakan contoh stereotip gender. Pandangan ini dapat membatasi kebebasan seseorang dalam menentukan minat, pekerjaan, dan pilihan hidupnya. Stereotip juga dapat membuat masyarakat menganggap bahwa terdapat peran tertentu yang hanya pantas dilakukan oleh satu gender.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Ketidaksetaraan pekerjaan rumah</h3>
+            <p>
+              Perempuan sering dianggap bertanggung jawab penuh atas pekerjaan rumah tangga dan mengurus keluarga, padahal tanggung jawab tersebut seharusnya dapat dibagi secara adil. Pembagian tanggung jawab yang tidak seimbang dapat membatasi kesempatan perempuan untuk mengembangkan pendidikan maupun kariernya.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Diskriminasi pendidikan</h3>
+            <p>
+              Perempuan terkadang dianggap tidak perlu mendapatkan pendidikan tinggi karena nantinya hanya bertugas mengurus keluarga. Pandangan ini dapat menghambat perkembangan kemampuan dan masa depan perempuan. Padahal, pendidikan merupakan hak setiap manusia tanpa memandang gender.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Kekerasan berbasis gender</h3>
+            <p>
+              Perempuan dapat mengalami pelecehan, kekerasan, dan perlakuan tidak adil karena gendernya. Permasalahan ini dapat terjadi di lingkungan keluarga, sekolah, tempat kerja, maupun ruang publik. Kekerasan berbasis gender harus ditangani melalui perlindungan hukum dan peningkatan kesadaran masyarakat.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Ketidaksetaraan dalam pekerjaan</h3>
+            <p>
+              Perempuan masih dapat mengalami perbedaan upah, keterbatasan kesempatan kerja, serta perlakuan diskriminatif di lingkungan profesional. Kemampuan perempuan terkadang dianggap lebih rendah hanya berdasarkan gender. Hal ini menunjukkan pentingnya sistem pekerjaan yang memberikan kesempatan berdasarkan kemampuan, bukan stereotip.
+            </p>
+          </div>
+
+          <h2 class="section-heading" style="margin-top: 28px;">Faktor Penyebab</h2>
+          <div class="item-block">
+            <h3 class="item-title">Budaya patriarki</h3>
+            <p>
+              Sistem sosial yang menempatkan laki-laki sebagai pihak yang lebih dominan dalam kekuasaan dan pengambilan keputusan. Sistem ini dapat membuat perempuan memiliki ruang yang lebih terbatas dalam menentukan pilihan hidupnya. Akibatnya, ketidaksetaraan gender dapat terus dipertahankan melalui kebiasaan dan aturan sosial.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Stereotip gender</h3>
+            <p>
+              Pandangan masyarakat mengenai peran yang dianggap pantas bagi perempuan dan laki-laki. Contohnya, anggapan bahwa perempuan harus mengurus rumah tangga sedangkan laki-laki harus menjadi pencari nafkah utama. Pandangan tersebut dapat membatasi kebebasan individu dan mempertahankan ketidaksetaraan.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Kurangnya pendidikan</h3>
+            <p>
+              Kurangnya pemahaman mengenai kesetaraan hak dan kesempatan dapat membuat diskriminasi terus dianggap sebagai hal yang normal. Pendidikan mengenai kesetaraan gender diperlukan agar masyarakat dapat memahami pentingnya menghormati hak setiap individu.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Ketimpangan ekonomi</h3>
+            <p>
+              Keterbatasan akses perempuan terhadap pekerjaan dan sumber daya ekonomi dapat mengurangi kemandirian mereka. Kondisi ini dapat membuat perempuan lebih bergantung secara finansial dan memiliki keterbatasan dalam menentukan keputusan hidupnya.
+            </p>
+          </div>
+          <div class="item-block">
+            <h3 class="item-title">Kebiasaan masyarakat</h3>
+            <p>
+              Tradisi atau kebiasaan tertentu yang membatasi peran perempuan dapat membuat ketidaksetaraan terus berlangsung dari generasi ke generasi. Kebiasaan tersebut perlu dievaluasi apabila bertentangan dengan hak dan kebebasan seseorang.
+            </p>
+          </div>
+        </article>
+
+        <article id="sec-global5" class="info-card">
+          <h2 class="section-heading">Keterkaitan SDGs dengan Kerja Sama Internasional</h2>
+          <p>
+            Pencapaian SDGs 5 tidak dapat dilakukan oleh satu negara saja karena diskriminasi dan ketidaksetaraan gender merupakan permasalahan yang terjadi di berbagai belahan dunia. Oleh karena itu, diperlukan kerja sama internasional untuk bertukar pengetahuan, menyusun kebijakan, serta memberikan dukungan dalam melindungi hak-hak perempuan.
+          </p>
+
+          <div class="item-block">
+            <h3 class="item-title">Bilateral</h3>
+            <p>
+              Kerja sama bilateral merupakan kerja sama yang dilakukan oleh dua negara untuk mencapai tujuan bersama. Contohnya adalah kerja sama Indonesia dan Australia melalui program Investing in Women. Program ini bertujuan meningkatkan pemberdayaan ekonomi perempuan, memperluas kesempatan kerja, serta mendorong lingkungan kerja yang lebih adil. Melalui program ini, perempuan didukung agar memiliki kesempatan untuk mengembangkan usaha, memperoleh penghasilan, dan berpartisipasi dalam kegiatan ekonomi. Kerja sama tersebut juga membantu meningkatkan pemahaman perusahaan mengenai pentingnya kesetaraan gender di lingkungan kerja. Dengan demikian, perempuan dapat memiliki kemandirian ekonomi dan kesempatan yang lebih luas untuk menentukan masa depannya.
+            </p>
+          </div>
+
+          <div class="item-block">
+            <h3 class="item-title">Regional</h3>
+            <p>
+              Kerja sama regional merupakan kerja sama antara beberapa negara yang berada dalam satu kawasan geografis. Contohnya adalah kerja sama negara-negara ASEAN melalui ASEAN Committee on Women (ACW). Organisasi ini menjadi wadah bagi negara-negara Asia Tenggara untuk membahas dan mengembangkan kebijakan mengenai kesetaraan gender serta perlindungan perempuan. Kerja sama ini mencakup upaya menghapus kekerasan terhadap perempuan dan anak, meningkatkan akses pendidikan, serta memperkuat kesempatan ekonomi perempuan. Negara-negara ASEAN juga dapat bertukar pengalaman mengenai cara mengatasi diskriminasi gender di masing-masing negara. Dengan adanya kerja sama regional, permasalahan yang terjadi di kawasan Asia Tenggara dapat ditangani melalui tindakan bersama.
+            </p>
+          </div>
+
+          <div class="item-block">
+            <h3 class="item-title">Multilateral</h3>
+            <p>
+              Kerja sama yang melibatkan banyak negara melalui organisasi atau perjanjian internasional, contohnya CEDAW (Convention on the Elimination of All Forms of Discrimination Against Women). CEDAW merupakan konvensi PBB yang bertujuan menghapus segala bentuk diskriminasi terhadap perempuan. Indonesia meratifikasinya melalui UU No. 7 Tahun 1984 sebagai bentuk komitmen untuk melindungi hak-hak perempuan.
+            </p>
+          </div>
+
+          <div class="item-block">
+            <h3 class="item-title">Peran Indonesia</h3>
+            <p>
+              Indonesia memiliki peran nyata dalam memperjuangkan kesetaraan gender melalui kebijakan nasional dan kerja sama internasional. Salah satu buktinya adalah pengesahan Undang-Undang Nomor 7 Tahun 1984 tentang pengesahan CEDAW. Melalui kebijakan ini, Indonesia berkomitmen untuk menghapus diskriminasi terhadap perempuan dalam berbagai bidang kehidupan, termasuk pendidikan, pekerjaan, kesehatan, dan kehidupan sosial.
+            </p>
+            <p>
+              Selain itu, Indonesia juga menjalankan program MAMPU bersama Australia untuk memperluas kesempatan perempuan dalam memperoleh layanan publik, perlindungan sosial, dan akses ekonomi. Program ini melibatkan organisasi masyarakat sipil dan kelompok perempuan sebagai bagian dari upaya memperjuangkan hak-hak perempuan.
+            </p>
+            <p>
+              Indonesia juga bekerja sama dengan ASEAN dan UN Women untuk memperkuat perlindungan perempuan serta menghapus diskriminasi berbasis gender. Berbagai kerja sama tersebut menunjukkan bahwa Indonesia tidak hanya mengakui pentingnya kesetaraan gender, tetapi juga ikut mengambil tindakan nyata untuk mewujudkannya. Kerja sama internasional ini juga penting karena setiap negara memiliki permasalahan dan tantangan yang berbeda. Dengan adanya kerja sama, negara-negara dapat saling berbagi pengalaman dan mengembangkan kebijakan yang lebih efektif. Hal ini diharapkan dapat mempercepat tercapainya kesetaraan gender secara global.
+            </p>
+          </div>
+          <div class="tab-pic-frame">
+            <img src="poster SDGS 5 (1) (1).png" alt="Ilustrasi SDGs 3" onerror="this.style.display='none';">
+          </div>
+        </article>
+      </section>
+
+      <!-- ================= PANCASILA ================= -->
+      <section id="tab-pancasila" class="tab-view">
+        <article class="info-card">
+          <h2 class="section-heading">Hubungan Pancasila dengan SDGs</h2>
+          <p>
+            Pancasila memiliki hubungan yang erat dengan SDGs karena keduanya memiliki tujuan untuk menciptakan kehidupan masyarakat yang adil, sejahtera, dan saling menghargai. Nilai-nilai dalam setiap sila Pancasila dapat diterapkan untuk mendukung pencapaian seluruh tujuan pembangunan berkelanjutan.
+          </p>
+
+          <div class="item-block">
+            <h3 class="item-title">Sila Pertama – Ketuhanan Yang Maha Esa</h3>
+            <p>
+              Menghormati hak dan kepercayaan setiap manusia. Hal ini berkaitan dengan SDGs 3, 10, dan 16 yang mengutamakan kesejahteraan, toleransi, dan keadilan. Setiap individu harus diberikan kebebasan untuk menjalankan kepercayaannya tanpa mendapatkan diskriminasi. Sikap saling menghormati juga dapat menciptakan kehidupan masyarakat yang damai.
+            </p>
+          </div>
+
+          <div class="item-block">
+            <h3 class="item-title">Sila Kedua – Kemanusiaan yang Adil dan Beradab</h3>
+            <p>
+              Menjunjung tinggi hak dan martabat manusia tanpa diskriminasi. Hal ini berkaitan dengan SDGs 1–5 dan 10 yang berfokus pada kesejahteraan serta kesetaraan manusia. Setiap orang berhak mendapatkan perlakuan yang adil tanpa memandang gender, kondisi ekonomi, maupun latar belakang. Nilai ini juga mengajarkan pentingnya menghormati hak asasi manusia.
+            </p>
+          </div>
+
+          <div class="item-block">
+            <h3 class="item-title">Sila Ketiga – Persatuan Indonesia</h3>
+            <p>
+              Mengutamakan persatuan dan kerja sama dalam menghadapi permasalahan bersama. Hal ini sejalan dengan SDGs 11 dan 13–15 yang membutuhkan kepedulian masyarakat terhadap lingkungan. Persatuan dapat diwujudkan melalui kerja sama dalam menjaga lingkungan, mengurangi konflik, dan menciptakan kehidupan yang harmonis. Setiap masyarakat memiliki tanggung jawab untuk menjaga kepentingan bersama.
+            </p>
+          </div>
+
+          <div class="item-block">
+            <h3 class="item-title">Sila Keempat – Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan</h3>
+            <p>
+              Mengutamakan demokrasi dan kesempatan masyarakat untuk berpendapat. Hal ini berkaitan dengan SDGs 5, 16, dan 17 yang mendorong partisipasi, keadilan, dan kerja sama. Setiap orang berhak menyampaikan aspirasi serta ikut berpartisipasi dalam pengambilan keputusan. Pendapat masyarakat harus dipertimbangkan secara adil tanpa membedakan status maupun latar belakang.
+            </p>
+          </div>
+
+          <div class="item-block">
+            <h3 class="item-title">Sila Kelima – Keadilan Sosial bagi Seluruh Rakyat Indonesia</h3>
+            <p>
+              Mewujudkan pemerataan kesejahteraan dan kesempatan bagi seluruh masyarakat. Hal ini sejalan dengan SDGs 1, 4, 8, 10, dan 12 yang bertujuan mengurangi kemiskinan dan kesenjangan serta meningkatkan kesejahteraan. Pembangunan harus memberikan manfaat bagi seluruh masyarakat, bukan hanya kelompok tertentu. Setiap orang berhak mendapatkan kesempatan yang sama untuk memenuhi kebutuhan dan meningkatkan kualitas hidupnya.
+            </p>
+          </div>
+          <div class="tab-pic-frame">
+            <img src="meet2.png" alt="Ilustrasi SDGs 4" onerror="this.style.display='none';">
+          </div>
+        </article>
+      </section>
+
+      <!-- ================= TENTANG SAYA ================= -->
+      <section id="tab-tentang" class="tab-view">
+        <article class="info-card">
+          <div class="about-layout">
+            <div class="about-details">
+              <h2 class="section-heading">Tentang Saya</h2>
+              <ul class="profile-meta">
+                <li><strong>Nama:</strong> Gwen Manuella Dewantoro</li>
+                <li><strong>Kelas/Absen:</strong> 9-5/14</li>
+                <li><strong>Ulang Tahun:</strong> 28 may 2012</li>
+                <li><strong>Political stance:</strong> communist</li>
+                <li><strong>Pintar dalam:</strong> humble, tik, mat</li>
+                <li><strong>Goals:</strong> master les biola dan menjadi anggota dpr</li>
+              </ul>
+            </div>
+
+            <div class="face-frame">
+              <img src="mog.jpe" alt="Foto Profil Gwen Manuella Dewantoro" onerror="this.style.display='none';">
+            </div>
+          </div>
+
+          <div class="accent-box" style="margin-top: 20px;">
+            <p>
+              Saya merasa sudah berkontribusi terhadap SDGs 5 dengan mulai meningkatkan kesadaran diri dan orang-orang di sekitar saya mengenai pentingnya kesetaraan gender. Saya sangat passionate terhadap topik ini karena sebagai perempuan, saya juga menjadi bagian dari kelompok yang masih sering menghadapi diskriminasi dan pembatasan hak dalam masyarakat. Menurut saya, setiap perempuan berhak memiliki suara, kebebasan, dan kesempatan yang sama tanpa harus merasa lebih rendah karena gendernya. Saya berusaha menunjukkan kepedulian tersebut melalui keberanian menyuarakan pendapat, mengkritisi pandangan yang merendahkan perempuan, serta tidak membenarkan stereotip gender. Walaupun kontribusi saya masih sederhana, saya berharap dapat ikut menciptakan lingkungan yang lebih adil dan meningkatkan kesadaran bahwa hak perempuan bukanlah sesuatu yang seharusnya dipertanyakan.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Kolaborasi IPS • PPKn • TIK — Sustainable Development Goals</p>
+    </footer>
+  </div>
+
+  <script>
+    const navButtons = document.querySelectorAll('.nav-btn');
+    const subLinks = document.querySelectorAll('.sub-link');
+    const tabViews = document.querySelectorAll('.tab-view');
+
+    function activateTab(tabId, scrollTargetId = null) {
+      tabViews.forEach((view) => {
+        view.classList.toggle('is-active', view.id === tabId);
+      });
+
+      navButtons.forEach((btn) => {
+        btn.classList.toggle('is-active', btn.dataset.tab === tabId);
+      });
+
+      if (scrollTargetId) {
+        const target = document.getElementById(scrollTargetId);
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          return;
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    navButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (btn.dataset.tab) {
+          activateTab(btn.dataset.tab);
+        }
+      });
+    });
+
+    subLinks.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        e.stopPropagation();
+        activateTab(link.dataset.tab, link.dataset.scroll || null);
+      });
+    });
+  </script>
+</body>
+</html>
